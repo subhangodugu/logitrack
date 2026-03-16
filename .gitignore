@@ -1,0 +1,25 @@
+# ── Backend ──
+logitrack-backend-v3/backend/target/
+*.class
+*.jar
+*.war
+
+# ── Frontend ──
+logitrack-frontend-v3/frontend/node_modules/
+logitrack-frontend-v3/frontend/build/
+
+# ── IDE ──
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+
+# ── Env ──
+.env
+*.log
